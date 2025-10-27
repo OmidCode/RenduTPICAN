@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="FR-fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio OMID MOLAÏE</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="alphabet.png" type="alphabet/x-icon" title="lettre icônes"> </a>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <h1>Portfolio Web Designer</h1>
+        <nav id="navbar">
+            <ul id="nav-links">
+                <li><a href="#about">À propos de moi</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <img src="bars-solid-full.svg" alt="navburger" id="navburger" />
+        </nav>
+        <button id="colorToggle">Changer le thème </button>
+    </header>
+
+    <main>
+        <section id="intro">
+        <div class="about" id="about">
+            <img src=https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg id="profilepic" alt="image d'un photographe se prenant en photo" />
+            <article>
+                Bonjour! Je m'appelle <strong>Omid</strong>, j'ai <strong>26 ans</strong> et je suis en <u>1ère année de
+                    Bachelor en Web Design.</u><br />
+                Je suis passionné par la création de designs web innovants et fonctionnels.<br />
+                trouver ci-dessous quelques-uns de mes projets récents.<br />
+                Je suis toujours à la recherche de nouvelles opportunités pour collaborer et apprendre.<br />
+                N'hésitez pas à me contacter pour toute question ou projet potentiel!<br />
+                Bonne visite ! <br />
+                <p id="advertise"> Ce site a été réalisé dans le cadre d'un exercice académique. <br />
+                Il ne reflète pas nécessairement mes compétences professionnelles complètes. <br />
+                Ni mes expériences passées ou projets. <br />Merci de votre compréhension.</p>
+            </article>
+        </div>
+        <div id="details">
+            <div class="skills">
+                <h3>Compétences</h3>
+                <div class="skillsList">
+                    <i class="fa-brands fa-html5"></i> HTML5 &nbsp;
+                    <i class="fa-brands fa-css3-alt"></i> CSS3 &nbsp;
+                    <i class="fa-brands fa-js"></i> JavaScript &nbsp;</br>
+                    <i class="fa-brands fa-figma"></i> Figma &nbsp;
+                    <i class="fa-brands fa-adobe"></i> Adobe Creative Suite &nbsp;
+                    <i class="fa-brands illustrator"></i> Adobe Illustrator &nbsp;
+                    <i class="fa-brands photoshop"></i> Adobe Photoshop &nbsp;
+                    <i class="fa-brands xd"></i> Adobe XD &nbsp;
+                </div>
+            </div>
+            <div class="experience">
+                <h3>Expérience</h3>
+                <p>Freelance UX/UI Designer, Ile-de-France (1an)</p>
+                <p>Employé polyvalent T-système France, Saint-Denis (3ans)</p>
+                <p>Designer graphique, Weldi, Paris 14e (2 ans)</p>
+            </div>
+        </div>
+        </section>
+
+        <section id="projectsSection">
+        <div class="projects" id="projects">
+            <div class="project">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg" alt="Projet 1">
+                    <h3>Site Web E-commerce</h3>
+                <p>Développement d'un site web e-commerce pour une boutique de mode locale, intégrant un design
+                    responsive et une expérience utilisateur optimisée.</p>
+            </div>
+            <div class="project">
+                <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg" alt="Projet 2">
+                <h3>Application Mobile</h3>
+                <p>Conception d'une application mobile pour la gestion des tâches quotidiennes, avec une interface
+                    intuitive et des fonctionnalités de rappel.</p>
+            </div>
+            <div class="project">
+                <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg" alt="Projet 3">
+                <h3>Refonte de Site Web</h3>
+                <p>Refonte complète du site web d'une organisation à but non lucratif, améliorant la navigation et
+                    l'accessibilité pour les utilisateurs.</p>
+            </div>
+            <div class="project">
+                <img src="https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg" alt="Projet 4">
+                <h3>Campagne de Marketing Digital</h3>
+                <p>Création et gestion d'une campagne de marketing digital pour une startup technologique, incluant
+                    la conception de visuels et la rédaction de contenu.</p>    
+            </div>
+        </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div id="contact">
+            <h2>Contactez-moi</h2>
+            <form action="contactmailmsg" method="get">
+                <input type="text" name="prenom" id="prenom" placeholder="Prenom"></input>
+                <input type="text" name="nom" id="nom" placeholder="Nom"></input>
+                <input type="email" name="email" id="email" placeholder="Email"></input>
+                <textarea rows="4" cols="50" placeholder="Votre message ici..."></textarea>
+                <input class="btn" type="submit" value="Envoyer">
+            </form>
+        </div>
+        <div id="socialmedia">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-square-behance"></i></a>
+        </div>
+        <p>&copy; 2025 Omid Molaïe. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
